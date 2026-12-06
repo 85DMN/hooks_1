@@ -1,0 +1,38 @@
+.back-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #2b6cb0;
+  padding: 8px 0;
+  font-size: 16px;
+}
+
+.profile {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.profile h2 {
+  margin: 12px 0 4px;
+}
+
+.profile p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.detail-avatar {
+  width: 96px;
+  height: 96px;
+  /* border-radius: 50%; */
+  object-fit: cover;
+}
+
+.placeholder {
+  color: #999;
+  padding: 20px;
+  border: 1px dashed #ddd;
+  border-radius: 8px;
+}
